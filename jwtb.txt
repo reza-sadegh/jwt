@@ -1,0 +1,18 @@
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+d:
+cd D\jwt
+node -e "console.log(require('crypto').randomBytes(32).toString('base64'))"
+
+or
+
+$bytes = New-Object byte[] 48
+$rng = [System.Security.Cryptography.RandomNumberGenerator]::Create()
+$rng.GetBytes($bytes)
+$JWT_SECRET = [Convert]::ToBase64String($bytes)
+$rng.Dispose()
+
+Write-Host $JWT_SECRET
+-------------------------------------------
+.\setup.ps1
+npm run create-admin
+npm run dev
