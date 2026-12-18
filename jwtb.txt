@@ -17,3 +17,7 @@ Write-Host $JWT_SECRET
 npm run create-admin
 npm run dev
 npm sart
+-----------------------------------
+chmod +x node_modules/.bin/vite
+sudo chmod +x node_modules/.bin/vite
+sudo chown -R $USER:$USER node_modules
