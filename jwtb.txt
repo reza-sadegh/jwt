@@ -16,3 +16,4 @@ Write-Host $JWT_SECRET
 .\setup.ps1
 npm run create-admin
 npm run dev
+npm sart
